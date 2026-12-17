@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LONEWOLF ENTERPRISE | Contact</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="brand">
+                <img src="images/lonewolflogo.jpeg" alt="Lonewolf Logo">
+                <span>LONEWOLF</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="page-banner">
+        <p class="tagline">WE WOULD LOVE TO HEAR FROM YOU</p>
+        <h1>CONTACT US</h1>
+        <p>Have questions about our shirts and hoodies? Send us an enquiry.</p>
+    </section>
+
+    <section class="contact-section section-padding">
+
+        <div class="contact-details">
+            <p class="tagline">GET IN TOUCH</p>
+            <h2>LET'S TALK FASHION.</h2>
+
+            <p>
+                Thank you for your interest in LONEWOLF ENTERPRISE.
+                Contact us with your questions, product enquiries
+                and suggestions.
+            </p>
+
+            <div class="contact-item">
+                <h3>BUSINESS NAME</h3>
+                <p>LONEWOLF ENTERPRISE</p>
+            </div>
+
+            <div class="contact-item">
+                <h3>PRODUCTS</h3>
+                <p>Shirts and Hoodies</p>
+            </div>
+
+            <div class="contact-item">
+                <h3>ENQUIRIES</h3>
+                <p>Use the enquiry form to contact our business.</p>
+            </div>
+        </div>
+
+        <div class="contact-form-container">
+            <h2>SEND AN ENQUIRY</h2>
+
+            <form id="contactForm">
+
+                <label for="name">Full Name</label>
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Enter your full name"
+                    required>
+
+                <label for="email">Email Address</label>
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Enter your email address"
+                    required>
+
+                <label for="product">Product of Interest</label>
+                <select id="product" required>
+                    <option value="">Select a product</option>
+                    <option>Classic T-Shirt</option>
+                    <option>Fashion Shirt</option>
+                    <option>Classic Hoodie</option>
+                    <option>Modern Hoodie</option>
+                    <option>Other Enquiry</option>
+                </select>
+
+                <label for="message">Your Message</label>
+                <textarea
+                    id="message"
+                    rows="5"
+                    placeholder="Write your enquiry here..."
+                    required></textarea>
+
+                <button type="submit" class="btn form-button">
+                    SUBMIT ENQUIRY
+                </button>
+
+                <p id="formMessage" aria-live="polite"></p>
+
+            </form>
+        </div>
+
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <img src="images/lonewolflogo.jpeg" alt="Lonewolf Logo">
+            <h3>LONEWOLF ENTERPRISE</h3>
+            <p>Stand out. Be different.</p>
+
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="products.html">Products</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <p class="copyright">
+                &copy; <span class="year"></span> LONEWOLF ENTERPRISE.
+                All Rights Reserved.
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
